@@ -73,6 +73,8 @@ a home for Roku, Brightscript, and SceneGraph resources
 [roact](https://github.com/Roblox/roact) - A React-inspired design pattern for building UI components.  
 [RokuFramework](https://github.com/mrkjffrsn/RokuFramework) - A MVC-style framework for building Roku channels rapidly.
 
+[react-native-roku](https://github.com/react-native-roku/react-native-roku) - Experimental SceneGraph renderer for building React Native apps in TypeScript and sideloading them on Roku OS 16+.
+
 ## Libraries
 
 ### Community
